@@ -1,6 +1,6 @@
 # Песенник Кошачьего музея
 
-Снимок от 11.12.2026. Все 60 фонограмм имеют сохранённый текст из метаданных Suno. Это исходные слова и режиссёрские пометки генерации, не независимая расшифровка звучания. Совпадающие тексты объединены внутри экспоната, но ссылки на каждую фонограмму сохранены. Все исторические интерпретации вымышлены.
+Снимок от 11.12.2026. Все 64 фонограммы имеют сохранённый текст из метаданных Suno. Это исходные слова и режиссёрские пометки генерации, не независимая расшифровка звучания. Совпадающие тексты объединены внутри экспоната, но ссылки на каждую фонограмму сохранены. Все исторические интерпретации вымышлены.
 
 Машиночитаемые источники: [lyrics-01.json](lyrics-01.json) · [lyrics-02.json](lyrics-02.json) · [lyrics-03.json](lyrics-03.json) · [lyrics-04.json](lyrics-04.json) · [sessions-2026-12-11.json](sessions-2026-12-11.json)
 
@@ -1068,6 +1068,137 @@ What is fur?
 प्यार से बढ़कर कुछ भी नहीं!
 [Outro — soft flute, spoken male]
 वैसे... दोनों में बाल बहुत हैं।
+```
+
+
+### 巨猫戦線 — Giant Cat Frontline
+
+**Редакция 1:** [Вариант 1](https://suno.com/song/cda3fea7-8273-4cbf-a803-546d2d21f9c2) · [Вариант 2](https://suno.com/song/3e710169-a566-47d4-a557-75be9ed93373)
+
+```text
+[Intro]
+夜の空が叫び出す
+黒い影が街を呑む
+誰もまだ答えを知らない
+猫の目が世界を見る
+[Verse 1]
+壊れたビルの隙間から
+赤い月が顔を出す
+教えてくれ あの巨大な
+獣は何を求める？
+[Pre-Chorus]
+走れ！叫べ！運命を越えて
+君の声が道になる
+食べてはいけないと誰が決めた？
+でもあいつは…でかすぎる！
+[Chorus]
+Giant Cat! Giant Cat!
+Breaking through the crimson sky!
+猫は神か 獣か？
+Tell me why! Tell me why!
+Giant Cat! Giant Cat!
+We will never run away!
+世界が壊れても
+We will fight another day!
+[Verse 2]
+冷たい風に震えた手
+君がそっと握りしめた
+白いひげと黒い稲妻
+もう戻れない朝が来る
+[Pre-Chorus]
+傷だらけの夢の中で
+まだ光は消えない
+もしこの猫が死の使いなら
+僕らは何を守る？
+[Chorus]
+Giant Cat! Giant Cat!
+Standing over sea and flame!
+愛も罪も呑み込んで
+Calling out my name!
+Giant Cat! Giant Cat!
+Even if the heavens fall!
+猫の運命を守るため
+We will give our all!
+[Bridge]
+Can you hear the ancient warning?
+Can you feel the city shake?
+If you ask 'can we eat the cat?' now,
+It may already be too late...
+[Final Chorus]
+Giant Cat! Giant Cat!
+Breaking through the burning sky!
+壊れそうなこの世界で
+Still we try! Still we try!
+Giant Cat! Giant Cat!
+We will never fade away!
+猫のため？人のため？
+We will face the final day!
+```
+
+
+### 猫は誰か — Who Is the Cat?
+
+**Редакция 1:** [Вариант 1](https://suno.com/song/0484d1d5-33b2-4a90-8781-98d3814fcbc0) · [Вариант 2](https://suno.com/song/7685b743-fe89-4040-997f-43aaec051d2c)
+
+```text
+[Intro — eerie piano, whispered female voice]
+静かに目を開ける
+誰もいない部屋の中
+聞こえるのは遠くから
+猫の足音だけ
+[Verse 1]
+鏡の中の顔は誰？
+ここにいるのは誰？
+君は私を見ているの？
+それとも私が…君？
+[Pre-Chorus]
+胸の奥で響く声
+走らないでとささやいた
+食べる 食べられる
+境はどこにある？
+[Chorus]
+Who is the cat? Who is the prey?
+Who draws the line between hunger and fate?
+猫は誰？ 僕は誰？
+闇の中で答えはない
+Who is the cat? Who am I?
+Under the broken neon sky
+もしも君が神様なら
+なぜこんなに寂しい？
+[Verse 2]
+巨大な影が窓に映る
+街は息をひそめた
+みんな恐れて目を伏せる
+でもなぜか目がそらせない
+[Pre-Chorus]
+食べてはいけないという言葉
+何から僕らを守る？
+もしも猫が悪夢なら
+なぜこんなに美しい？
+[Chorus]
+Who is the cat? Who is the prey?
+Who keeps calling me far away?
+猫は誰？ 君は誰？
+壊れそうで壊れない
+Who is the cat? Who am I?
+Under the red and silent sky
+もしも僕が夢なら
+誰が今目を覚ます？
+[Bridge — sudden silence, intimate spoken voice]
+Don't ask if you can eat the cat
+Ask who taught you to be hungry
+Don't ask if the beast is outside
+Ask why it breathes inside you
+[Final Chorus — explosive emotional lift]
+Who is the cat? Who is the prey?
+Nothing remains the same today
+猫は誰？ 僕は誰？
+答えは風に溶けてゆく
+Who is the cat? Who am I?
+One last cry beneath the sky
+もしもすべて嘘でも
+君だけは忘れない
+[Outro — distant piano and a single breath]
 ```
 
 ## Электронная переработка
