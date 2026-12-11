@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "fiction": true,
+  "sessions": [
+    {
+      "exhibit": "anime-action",
+      "variants": [
+        {
+          "id": "cda3fea7-8273-4cbf-a803-546d2d21f9c2",
+          "title": "巨猫戦線 — Giant Cat Frontline",
+          "url": "https://suno.com/song/cda3fea7-8273-4cbf-a803-546d2d21f9c2",
+          "status": "complete",
+          "created_at": "2026-12-11T12:07:53Z",
+          "metadata": {
+            "controls": {
+              "style_influence": 0.9
+            },
+            "description": null,
+            "duration": 168.8,
+            "lyrics": "[Intro]\n夜の空が叫び出す\n黒い影が街を呑む\n誰もまだ答えを知らない\n猫の目が世界を見る\n[Verse 1]\n壊れたビルの隙間から\n赤い月が顔を出す\n教えてくれ あの巨大な\n獣は何を求める？\n[Pre-Chorus]\n走れ！叫べ！運命を越えて\n君の声が道になる\n食べてはいけないと誰が決めた？\nでもあいつは…でかすぎる！\n[Chorus]\nGiant Cat! Giant Cat!\nBreaking through the crimson sky!\n猫は神か 獣か？\nTell me why! Tell me why!\nGiant Cat! Giant Cat!\nWe will never run away!\n世界が壊れても\nWe will fight another day!\n[Verse 2]\n冷たい風に震えた手\n君がそっと握りしめた\n白いひげと黒い稲妻\nもう戻れない朝が来る\n[Pre-Chorus]\n傷だらけの夢の中で\nまだ光は消えない\nもしこの猫が死の使いなら\n僕らは何を守る？\n[Chorus]\nGiant Cat! Giant Cat!\nStanding over sea and flame!\n愛も罪も呑み込んで\nCalling out my name!\nGiant Cat! Giant Cat!\nEven if the heavens fall!\n猫の運命を守るため\nWe will give our all!\n[Bridge]\nCan you hear the ancient warning?\nCan you feel the city shake?\nIf you ask 'can we eat the cat?' now,\nIt may already be too late...\n[Final Chorus]\nGiant Cat! Giant Cat!\nBreaking through the burning sky!\n壊れそうなこの世界で\nStill we try! Still we try!\nGiant Cat! Giant Cat!\nWe will never fade away!\n猫のため？人のため？\nWe will face the final day!",
+            "model": "v6",
+            "style": "High-energy Japanese mecha and kaiju anime opening theme, 164 BPM, original dramatic J-rock and melodic pop rock, expressive soaring female lead and male backing vocals, urgent driving electric guitars, fast live drums, melodic bass, orchestral strings, cinematic brass accents and nonliturgical wordless choir, immediate memorable melodic chorus, syncopated stops, energetic heroic tension and bittersweet emotional lift, concise dramatic arrangement with clear intro verse prechorus chorus, Japanese lyrics with English chant hook, absurd giant cat premise treated completely seriously, original composition, no existing melodies or vocal impersonation.",
+            "type": "generate"
+          }
+        },
+        {
+          "id": "3e710169-a566-47d4-a557-75be9ed93373",
+          "title": "巨猫戦線 — Giant Cat Frontline",
+          "url": "https://suno.com/song/3e710169-a566-47d4-a557-75be9ed93373",
+          "status": "complete",
+          "created_at": "2026-12-11T12:07:53Z",
+          "metadata": {
+            "controls": {
+              "style_influence": 0.9
+            },
+            "description": null,
+            "duration": 168.76,
+            "lyrics": "[Intro]\n夜の空が叫び出す\n黒い影が街を呑む\n誰もまだ答えを知らない\n猫の目が世界を見る\n[Verse 1]\n壊れたビルの隙間から\n赤い月が顔を出す\n教えてくれ あの巨大な\n獣は何を求める？\n[Pre-Chorus]\n走れ！叫べ！運命を越えて\n君の声が道になる\n食べてはいけないと誰が決めた？\nでもあいつは…でかすぎる！\n[Chorus]\nGiant Cat! Giant Cat!\nBreaking through the crimson sky!\n猫は神か 獣か？\nTell me why! Tell me why!\nGiant Cat! Giant Cat!\nWe will never run away!\n世界が壊れても\nWe will fight another day!\n[Verse 2]\n冷たい風に震えた手\n君がそっと握りしめた\n白いひげと黒い稲妻\nもう戻れない朝が来る\n[Pre-Chorus]\n傷だらけの夢の中で\nまだ光は消えない\nもしこの猫が死の使いなら\n僕らは何を守る？\n[Chorus]\nGiant Cat! Giant Cat!\nStanding over sea and flame!\n愛も罪も呑み込んで\nCalling out my name!\nGiant Cat! Giant Cat!\nEven if the heavens fall!\n猫の運命を守るため\nWe will give our all!\n[Bridge]\nCan you hear the ancient warning?\nCan you feel the city shake?\nIf you ask 'can we eat the cat?' now,\nIt may already be too late...\n[Final Chorus]\nGiant Cat! Giant Cat!\nBreaking through the burning sky!\n壊れそうなこの世界で\nStill we try! Still we try!\nGiant Cat! Giant Cat!\nWe will never fade away!\n猫のため？人のため？\nWe will face the final day!",
+            "model": "v6",
+            "style": "High-energy Japanese mecha and kaiju anime opening theme, 164 BPM, original dramatic J-rock and melodic pop rock, expressive soaring female lead and male backing vocals, urgent driving electric guitars, fast live drums, melodic bass, orchestral strings, cinematic brass accents and nonliturgical wordless choir, immediate memorable melodic chorus, syncopated stops, energetic heroic tension and bittersweet emotional lift, concise dramatic arrangement with clear intro verse prechorus chorus, Japanese lyrics with English chant hook, absurd giant cat premise treated completely seriously, original composition, no existing melodies or vocal impersonation.",
+            "type": "generate"
+          }
+        }
+      ]
+    },
+    {
+      "exhibit": "anime-psychological",
+      "variants": [
+        {
+          "id": "0484d1d5-33b2-4a90-8781-98d3814fcbc0",
+          "title": "猫は誰か — Who Is the Cat?",
+          "url": "https://suno.com/song/0484d1d5-33b2-4a90-8781-98d3814fcbc0",
+          "status": "complete",
+          "created_at": "2026-12-11T12:08:10Z",
+          "metadata": {
+            "controls": {
+              "style_influence": 0.9
+            },
+            "description": null,
+            "duration": 184.48,
+            "lyrics": "[Intro — eerie piano, whispered female voice]\n静かに目を開ける\n誰もいない部屋の中\n聞こえるのは遠くから\n猫の足音だけ\n[Verse 1]\n鏡の中の顔は誰？\nここにいるのは誰？\n君は私を見ているの？\nそれとも私が…君？\n[Pre-Chorus]\n胸の奥で響く声\n走らないでとささやいた\n食べる 食べられる\n境はどこにある？\n[Chorus]\nWho is the cat? Who is the prey?\nWho draws the line between hunger and fate?\n猫は誰？ 僕は誰？\n闇の中で答えはない\nWho is the cat? Who am I?\nUnder the broken neon sky\nもしも君が神様なら\nなぜこんなに寂しい？\n[Verse 2]\n巨大な影が窓に映る\n街は息をひそめた\nみんな恐れて目を伏せる\nでもなぜか目がそらせない\n[Pre-Chorus]\n食べてはいけないという言葉\n何から僕らを守る？\nもしも猫が悪夢なら\nなぜこんなに美しい？\n[Chorus]\nWho is the cat? Who is the prey?\nWho keeps calling me far away?\n猫は誰？ 君は誰？\n壊れそうで壊れない\nWho is the cat? Who am I?\nUnder the red and silent sky\nもしも僕が夢なら\n誰が今目を覚ます？\n[Bridge — sudden silence, intimate spoken voice]\nDon't ask if you can eat the cat\nAsk who taught you to be hungry\nDon't ask if the beast is outside\nAsk why it breathes inside you\n[Final Chorus — explosive emotional lift]\nWho is the cat? Who is the prey?\nNothing remains the same today\n猫は誰？ 僕は誰？\n答えは風に溶けてゆく\nWho is the cat? Who am I?\nOne last cry beneath the sky\nもしもすべて嘘でも\n君だけは忘れない\n[Outro — distant piano and a single breath]",
+            "model": "v6",
+            "style": "Dark psychological Japanese anime opening, unsettling alternative J-rock and cinematic art rock, 124 BPM with a propulsive uneven rhythmic feel, haunting intimate female lead and ghostly layered male harmonies, eerie piano motif, dissonant orchestral strings, pulsing electric bass, sharp distorted guitars and expressive live drums, tense whispered verses exploding into anguished soaring melodic chorus, surprising harmonic turns and brief silence, surreal apocalyptic atmosphere, philosophical identity crisis, melancholic yet catchy opening theme, Japanese vocals with English hook phrases, wordless nonliturgical choral texture, original music and lyrics, no existing melody or vocal impersonation.",
+            "type": "generate"
+          }
+        },
+        {
+          "id": "7685b743-fe89-4040-997f-43aaec051d2c",
+          "title": "猫は誰か — Who Is the Cat?",
+          "url": "https://suno.com/song/7685b743-fe89-4040-997f-43aaec051d2c",
+          "status": "complete",
+          "created_at": "2026-12-11T12:08:10Z",
+          "metadata": {
+            "controls": {
+              "style_influence": 0.9
+            },
+            "description": null,
+            "duration": 183.6,
+            "lyrics": "[Intro — eerie piano, whispered female voice]\n静かに目を開ける\n誰もいない部屋の中\n聞こえるのは遠くから\n猫の足音だけ\n[Verse 1]\n鏡の中の顔は誰？\nここにいるのは誰？\n君は私を見ているの？\nそれとも私が…君？\n[Pre-Chorus]\n胸の奥で響く声\n走らないでとささやいた\n食べる 食べられる\n境はどこにある？\n[Chorus]\nWho is the cat? Who is the prey?\nWho draws the line between hunger and fate?\n猫は誰？ 僕は誰？\n闇の中で答えはない\nWho is the cat? Who am I?\nUnder the broken neon sky\nもしも君が神様なら\nなぜこんなに寂しい？\n[Verse 2]\n巨大な影が窓に映る\n街は息をひそめた\nみんな恐れて目を伏せる\nでもなぜか目がそらせない\n[Pre-Chorus]\n食べてはいけないという言葉\n何から僕らを守る？\nもしも猫が悪夢なら\nなぜこんなに美しい？\n[Chorus]\nWho is the cat? Who is the prey?\nWho keeps calling me far away?\n猫は誰？ 君は誰？\n壊れそうで壊れない\nWho is the cat? Who am I?\nUnder the red and silent sky\nもしも僕が夢なら\n誰が今目を覚ます？\n[Bridge — sudden silence, intimate spoken voice]\nDon't ask if you can eat the cat\nAsk who taught you to be hungry\nDon't ask if the beast is outside\nAsk why it breathes inside you\n[Final Chorus — explosive emotional lift]\nWho is the cat? Who is the prey?\nNothing remains the same today\n猫は誰？ 僕は誰？\n答えは風に溶けてゆく\nWho is the cat? Who am I?\nOne last cry beneath the sky\nもしもすべて嘘でも\n君だけは忘れない\n[Outro — distant piano and a single breath]",
+            "model": "v6",
+            "style": "Dark psychological Japanese anime opening, unsettling alternative J-rock and cinematic art rock, 124 BPM with a propulsive uneven rhythmic feel, haunting intimate female lead and ghostly layered male harmonies, eerie piano motif, dissonant orchestral strings, pulsing electric bass, sharp distorted guitars and expressive live drums, tense whispered verses exploding into anguished soaring melodic chorus, surprising harmonic turns and brief silence, surreal apocalyptic atmosphere, philosophical identity crisis, melancholic yet catchy opening theme, Japanese vocals with English hook phrases, wordless nonliturgical choral texture, original music and lyrics, no existing melody or vocal impersonation.",
+            "type": "generate"
+          }
+        }
+      ]
+    }
+  ]
+}
