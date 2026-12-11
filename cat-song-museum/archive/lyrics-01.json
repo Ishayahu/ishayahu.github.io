@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-11",
+  "source": "Suno stored generation lyrics, not independently transcribed performance",
+  "records": [
+    {
+      "exhibit": "folk",
+      "id": "e136e7ec-4b41-4522-a4e8-3a2f2772b2c8",
+      "title": "Народная — вариант 1",
+      "suno_title": "Некошерно есть котов — народная",
+      "url": "https://suno.com/song/e136e7ec-4b41-4522-a4e8-3a2f2772b2c8",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 118.8,
+        "lyrics": "[Verse 1]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus — entire village sings]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Final chorus]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Outro]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Traditional acoustic European village folk song, Eastern European and Central European peasant dance tradition, rustic old-world communal singing in Russian, catchy simple original folk melody, strophic form, lilting brisk 6/8 dance, fiddle, button accordion, acoustic plucked strings, wooden flute and light hand drum, robust natural male and female village voices, call and response between solo singer and communal chorus, lively organic acoustic performance, earthy humor but sincere singing, memorable repeatable chorus, no electronic production, no modern pop, no rock guitars, no cinematic orchestra. Clear Russian diction.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "folk",
+      "id": "d7036ae1-61ec-46c9-8403-8d57abc4004c",
+      "title": "Народная — вариант 2",
+      "suno_title": "Некошерно есть котов — народная",
+      "url": "https://suno.com/song/d7036ae1-61ec-46c9-8403-8d57abc4004c",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 118.76,
+        "lyrics": "[Verse 1]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus — entire village sings]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Final chorus]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Outro]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Traditional acoustic European village folk song, Eastern European and Central European peasant dance tradition, rustic old-world communal singing in Russian, catchy simple original folk melody, strophic form, lilting brisk 6/8 dance, fiddle, button accordion, acoustic plucked strings, wooden flute and light hand drum, robust natural male and female village voices, call and response between solo singer and communal chorus, lively organic acoustic performance, earthy humor but sincere singing, memorable repeatable chorus, no electronic production, no modern pop, no rock guitars, no cinematic orchestra. Clear Russian diction.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "north",
+      "id": "efdf2100-d1f6-41b0-83a1-2e13a10436d7",
+      "title": "Коты люты — северная боевая песнь — вариант 1",
+      "suno_title": "Коты люты — северная боевая песнь",
+      "url": "https://suno.com/song/efdf2100-d1f6-41b0-83a1-2e13a10436d7",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 89.2,
+        "lyrics": "[Low male solo call]\nКоты люты!\n[Warband response]\nТы не коты!\n[Warband in unison]\nКоты люты, ты не коты!\nКоты люты, ты не коты!\n[Drums and foot stomps]\n[Lead]\nКоты люты!\n[Warband response]\nТы не коты!\n[All voices — powerful rhythmic chant]\nКоты люты, ты не коты!\nКоты люты, ты не коты!\n[Wordless low male chant]\n[Final refrain — slower, massive unison]\nКоты люты!\nТы не коты!",
+        "model": "v6",
+        "style": "Original archaic Norse-inspired warrior folk chant, imagined Viking age oral tradition, raw powerful low male warband voices, terse four syllable calls and forceful collective answers, memorable primitive modal melody, narrow range, cyclical rhythm, pounding low frame drums, foot stomps, occasional wooden horn and ancient-sounding bowed lyre drone, open outdoor acoustics, 92 BPM, dark resolute martial energy, build from lone voice to massed unison chanting, no modern military brass, no electric guitars, no metal, no cinematic symphonic orchestra, no modern pop, no polished cathedral harmony. Russian lyrics only as supplied, no additional words, original tune independent of any other song. Historically inspired fantasy rather than an authentic historical reconstruction.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "north",
+      "id": "1ffb9ab6-8890-437f-a4c8-f6c8e49fac21",
+      "title": "Коты люты — северная боевая песнь — вариант 2",
+      "suno_title": "Коты люты — северная боевая песнь",
+      "url": "https://suno.com/song/1ffb9ab6-8890-437f-a4c8-f6c8e49fac21",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 88.72,
+        "lyrics": "[Low male solo call]\nКоты люты!\n[Warband response]\nТы не коты!\n[Warband in unison]\nКоты люты, ты не коты!\nКоты люты, ты не коты!\n[Drums and foot stomps]\n[Lead]\nКоты люты!\n[Warband response]\nТы не коты!\n[All voices — powerful rhythmic chant]\nКоты люты, ты не коты!\nКоты люты, ты не коты!\n[Wordless low male chant]\n[Final refrain — slower, massive unison]\nКоты люты!\nТы не коты!",
+        "model": "v6",
+        "style": "Original archaic Norse-inspired warrior folk chant, imagined Viking age oral tradition, raw powerful low male warband voices, terse four syllable calls and forceful collective answers, memorable primitive modal melody, narrow range, cyclical rhythm, pounding low frame drums, foot stomps, occasional wooden horn and ancient-sounding bowed lyre drone, open outdoor acoustics, 92 BPM, dark resolute martial energy, build from lone voice to massed unison chanting, no modern military brass, no electric guitars, no metal, no cinematic symphonic orchestra, no modern pop, no polished cathedral harmony. Russian lyrics only as supplied, no additional words, original tune independent of any other song. Historically inspired fantasy rather than an authentic historical reconstruction.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "revolution",
+      "id": "e64c3c05-6779-4d74-8a25-6094149828c4",
+      "title": "Революционный марш — вариант 1",
+      "suno_title": "Некошерно есть котов — марш",
+      "url": "https://suno.com/song/e64c3c05-6779-4d74-8a25-6094149828c4",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 99.64,
+        "lyrics": "[Verse 1]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Spoken outro, sudden silence]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6-mini",
+        "style": "French revolutionary military anthem, late 18th century, recognizable public-domain La Marseillaise melodic contour, bright major key, marching snare, trumpets, brass, male lead and massed male choir, triumphant solemn delivery of absurd Russian lyrics, clear Russian diction, no comic voice, sudden deadpan spoken ending. 116 BPM, brisk 4/4.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "revolution",
+      "id": "be6035eb-2ad4-480a-b365-8e9595c95e39",
+      "title": "Революционный марш — вариант 2",
+      "suno_title": "Некошерно есть котов — марш",
+      "url": "https://suno.com/song/be6035eb-2ad4-480a-b365-8e9595c95e39",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 99.96,
+        "lyrics": "[Verse 1]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Spoken outro, sudden silence]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6-mini",
+        "style": "French revolutionary military anthem, late 18th century, recognizable public-domain La Marseillaise melodic contour, bright major key, marching snare, trumpets, brass, male lead and massed male choir, triumphant solemn delivery of absurd Russian lyrics, clear Russian diction, no comic voice, sudden deadpan spoken ending. 116 BPM, brisk 4/4.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "litany",
+      "id": "80f0d0ca-819c-4f49-93f6-8403ed37c47f",
+      "title": "Литания — вариант 1",
+      "suno_title": "Некошерно есть котов — литания",
+      "url": "https://suno.com/song/80f0d0ca-819c-4f49-93f6-8403ed37c47f",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 110,
+        "lyrics": "[Verse 1 — solemn low male choir]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2 — growing choir]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus — massive antiphonal choir]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Coda — lone solemn bass cantor]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6-mini",
+        "style": "Grimdark gothic science fantasy cathedral liturgy, medieval Gregorian-inspired plainchant evolving into solemn medieval organum and massive deep male monastic choir, antiphonal bass cantor and answering choir, dark modal Dorian melody, free chant rhythm, immense stone cathedral reverberation, distant tolling bells and low pipe organ drone, ominous sacred grandeur, no guitars, no pop beat, no modern lead singer, no comedy voice. Russian lyrics sung clearly and with absolute religious solemnity. Final two lines intoned by a lone bass cantor.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "litany",
+      "id": "6392acdd-8ff5-4460-a326-5936f05a575e",
+      "title": "Литания — вариант 2",
+      "suno_title": "Некошерно есть котов — литания",
+      "url": "https://suno.com/song/6392acdd-8ff5-4460-a326-5936f05a575e",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 109.92,
+        "lyrics": "[Verse 1 — solemn low male choir]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2 — growing choir]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus — massive antiphonal choir]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Coda — lone solemn bass cantor]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6-mini",
+        "style": "Grimdark gothic science fantasy cathedral liturgy, medieval Gregorian-inspired plainchant evolving into solemn medieval organum and massive deep male monastic choir, antiphonal bass cantor and answering choir, dark modal Dorian melody, free chant rhythm, immense stone cathedral reverberation, distant tolling bells and low pipe organ drone, ominous sacred grandeur, no guitars, no pop beat, no modern lead singer, no comedy voice. Russian lyrics sung clearly and with absolute religious solemnity. Final two lines intoned by a lone bass cantor.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "litany",
+      "id": "fcd947ef-cbd9-44d8-89bd-077435c6cf50",
+      "title": "Полифоническая литания — вариант 1",
+      "suno_title": "Некошерно есть котов — полифоническая литания",
+      "url": "https://suno.com/song/fcd947ef-cbd9-44d8-89bd-077435c6cf50",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 149.8,
+        "lyrics": "[Verse 1 — solo bass, tenor enters in imitation after two beats]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2 — four independent voices, staggered entrances]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus — dense imitative counterpoint, overlapping fugato entries]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Chorus — stretto, four overlapping vocal melodies, then tutti cadence]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Coda — lone bass cantor]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Grimdark gothic science fantasy cathedral sacred choral music, late medieval and Renaissance imitative vocal polyphony, four to six independent male vocal lines (bass, baritone, tenor, high tenor), canon-like staggered entries, fugato, melismatic overlapping phrases, stretto, sustained bass cantus firmus while upper voices sing distinct moving counter-melodies. NOT homophonic block chords or simple unison. Chorus especially dense interweaving overlapping repetitions of Russian word Некошерно, all parts converge only at climactic cadence. Dark modal harmony, immense cathedral reverb, restrained low pipe organ pedal and distant bells, no drums or guitars. Solemn and ominous, clear Russian diction, final lone bass.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "litany",
+      "id": "5131feeb-6846-47f4-84bd-8d9bf2c1d2ba",
+      "title": "Полифоническая литания — вариант 2",
+      "suno_title": "Некошерно есть котов — полифоническая литания",
+      "url": "https://suno.com/song/5131feeb-6846-47f4-84bd-8d9bf2c1d2ba",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 149.8,
+        "lyrics": "[Verse 1 — solo bass, tenor enters in imitation after two beats]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n\n[Verse 2 — four independent voices, staggered entrances]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n\n[Chorus — dense imitative counterpoint, overlapping fugato entries]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Chorus — stretto, four overlapping vocal melodies, then tutti cadence]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n\n[Coda — lone bass cantor]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Grimdark gothic science fantasy cathedral sacred choral music, late medieval and Renaissance imitative vocal polyphony, four to six independent male vocal lines (bass, baritone, tenor, high tenor), canon-like staggered entries, fugato, melismatic overlapping phrases, stretto, sustained bass cantus firmus while upper voices sing distinct moving counter-melodies. NOT homophonic block chords or simple unison. Chorus especially dense interweaving overlapping repetitions of Russian word Некошерно, all parts converge only at climactic cadence. Dark modal harmony, immense cathedral reverb, restrained low pipe organ pedal and distant bells, no drums or guitars. Solemn and ominous, clear Russian diction, final lone bass.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    }
+  ]
+}
