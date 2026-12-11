@@ -1,7 +1,7 @@
 {
   "title": "Некошерно есть котов",
   "subtitle": "История двух музыкальных традиций",
-  "version": "0.1",
+  "version": "0.2",
   "fiction": true,
   "branches": {
     "main": "Имперская традиция",
@@ -481,6 +481,104 @@
         "caption": "Художественная реконструкция, ИИ",
         "pending": true
       }
+    }
+  ],
+  "epochs": [
+    {
+      "id": "ancient",
+      "label": "Древность",
+      "title": "Северные земли",
+      "period": "Древняя эпоха",
+      "exhibits": [
+        "north"
+      ]
+    },
+    {
+      "id": "folk-age",
+      "label": "Народная эпоха",
+      "title": "Устная традиция",
+      "period": "До революции",
+      "exhibits": [
+        "folk"
+      ]
+    },
+    {
+      "id": "revolution-age",
+      "label": "Революция",
+      "title": "Великий переворот",
+      "period": "Революционная эпоха",
+      "exhibits": [
+        "revolution"
+      ]
+    },
+    {
+      "id": "religious-age",
+      "label": "Религиозная эпоха",
+      "title": "Культ и подполье",
+      "period": "Религиозное ужесточение",
+      "exhibits": [
+        "litany",
+        "nigun",
+        "swing"
+      ]
+    },
+    {
+      "id": "colonial-age",
+      "label": "Колонии",
+      "title": "Заморские музыкальные традиции",
+      "period": "Колониальная эпоха",
+      "exhibits": [
+        "work",
+        "tango",
+        "blues"
+      ]
+    },
+    {
+      "id": "enlightenment",
+      "label": "Просвещение",
+      "title": "Светская музыкальная культура",
+      "period": "Эпоха Просвещения",
+      "exhibits": [
+        "ode"
+      ]
+    },
+    {
+      "id": "war",
+      "label": "Великая война",
+      "title": "Империя в годы войны",
+      "period": "Эпоха мобилизации",
+      "exhibits": [
+        "imperial"
+      ]
+    },
+    {
+      "id": "revival",
+      "label": "Возрождение",
+      "title": "Музыкальные возрождения",
+      "period": "Современная эпоха",
+      "exhibits": [
+        "power",
+        "pagan",
+        "death"
+      ]
+    },
+    {
+      "id": "digital",
+      "label": "Цифровая эпоха",
+      "title": "Электронная переработка",
+      "period": "Начало XXI века",
+      "exhibits": [
+        "montagem"
+      ]
+    },
+    {
+      "id": "epilogue",
+      "label": "Эпилог",
+      "title": "Культурный упадок",
+      "period": "Современность",
+      "exhibits": [
+        "mumble"
+      ]
     }
   ]
 }
