@@ -413,16 +413,17 @@
       "media": [
         {
           "type": "suno",
-          "id": "141a4381-09fc-4e27-b516-e2b4e4a87747",
-          "title": "Коты люты — Death Metal — вариант 1"
+          "id": "03c62206-93c4-46c9-b06d-edb5681025f9",
+          "title": "Death Metal — Take Two (выбранная версия)"
         },
         {
           "type": "suno",
-          "id": "03c62206-93c4-46c9-b06d-edb5681025f9",
-          "title": "Коты люты — Death Metal — вариант 2"
+          "id": "141a4381-09fc-4e27-b516-e2b4e4a87747",
+          "title": "Коты люты — Death Metal — вариант 1"
         }
       ],
-      "artwork": null
+      "artwork": null,
+      "selectedTrackId": "03c62206-93c4-46c9-b06d-edb5681025f9"
     },
     {
       "id": "montagem",
