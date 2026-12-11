@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-11",
+  "source": "Suno stored generation lyrics, not independently transcribed performance",
+  "records": [
+    {
+      "exhibit": "death",
+      "id": "03c62206-93c4-46c9-b06d-edb5681025f9",
+      "title": "Death Metal — Take Two (выбранная версия)",
+      "suno_title": "Коты люты — Death Metal",
+      "url": "https://suno.com/song/03c62206-93c4-46c9-b06d-edb5681025f9",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "audio_influence": 0.75,
+          "style_influence": 0.9
+        },
+        "cover_audio_id": "efdf2100-d1f6-41b0-83a1-2e13a10436d7",
+        "description": null,
+        "duration": 125.36,
+        "lyrics": "[Intro — original northern chant motif on distorted guitars]\n[Deep guttural growl]\nКоты люты!\nТы не коты!\nКоты люты!\nТы не коты!\n[Blast beats and tremolo riff]\n[Growled refrain]\nКоты люты, ты не коты!\nКоты люты, ты не коты!\n[Instrumental — source melody developed as a heavy riff]\n[Half-time breakdown — layered death growls]\nКоты люты!\nТы не коты!\nКоты люты!\nТы не коты!\n[Final refrain]\nКоты люты, ты не коты!",
+        "model": "v6",
+        "style": "Old-school melodic death metal with brutal death growls, down-tuned distorted guitars, aggressive tremolo picking, fast double kick drums, blast beats, chromatic tension, memorable dark melodic riffs derived directly from the supplied northern war chant motif. 178 BPM, contrasting half-time breakdown, organic powerful live drums, genuine guttural vocals throughout, no clean power metal singing, no symphonic orchestra, no folk instruments, no pop chorus. Preserve the recognizable ancient chant melody in lead guitar and rhythmic vocal cadence, reinterpret as a modern extreme metal track with original Russian refrain only. Serious intense musical performance.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "death",
+      "id": "141a4381-09fc-4e27-b516-e2b4e4a87747",
+      "title": "Коты люты — Death Metal — вариант 1",
+      "suno_title": "Коты люты — Death Metal",
+      "url": "https://suno.com/song/141a4381-09fc-4e27-b516-e2b4e4a87747",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "audio_influence": 0.75,
+          "style_influence": 0.9
+        },
+        "cover_audio_id": "efdf2100-d1f6-41b0-83a1-2e13a10436d7",
+        "description": null,
+        "duration": 124.76,
+        "lyrics": "[Intro — original northern chant motif on distorted guitars]\n[Deep guttural growl]\nКоты люты!\nТы не коты!\nКоты люты!\nТы не коты!\n[Blast beats and tremolo riff]\n[Growled refrain]\nКоты люты, ты не коты!\nКоты люты, ты не коты!\n[Instrumental — source melody developed as a heavy riff]\n[Half-time breakdown — layered death growls]\nКоты люты!\nТы не коты!\nКоты люты!\nТы не коты!\n[Final refrain]\nКоты люты, ты не коты!",
+        "model": "v6",
+        "style": "Old-school melodic death metal with brutal death growls, down-tuned distorted guitars, aggressive tremolo picking, fast double kick drums, blast beats, chromatic tension, memorable dark melodic riffs derived directly from the supplied northern war chant motif. 178 BPM, contrasting half-time breakdown, organic powerful live drums, genuine guttural vocals throughout, no clean power metal singing, no symphonic orchestra, no folk instruments, no pop chorus. Preserve the recognizable ancient chant melody in lead guitar and rhythmic vocal cadence, reinterpret as a modern extreme metal track with original Russian refrain only. Serious intense musical performance.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "pop",
+      "id": "0c35c16d-3999-40dd-b7f7-b1f753fb15e2",
+      "title": "Формула поп-хита — редакция I",
+      "suno_title": "Некошерно есть котов — формула поп-хита",
+      "url": "https://suno.com/song/0c35c16d-3999-40dd-b7f7-b1f753fb15e2",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "style_influence": 0.9
+        },
+        "description": null,
+        "duration": 154.64,
+        "lyrics": "[Verse 1 — quiet low descending melody resolving to tonic, straight four-on-the-floor]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\n[Pre-Chorus — triplet rhythm, rapid syllables on two pitches, building tension]\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n[Full one-beat silence]\n[Chorus — explosive high-register emotional belting, vocal harmonies]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Post-Chorus — wordless soaring melodic vocal hook]\nО-о-о, э-эй, о-о-о!\n[Verse 2 — same verse tune and chords, soft intimate voice, distant backing harmonies]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n[Rap bridge — contrasting guest rapper, lazy slurred flow, sparse beat]\nНа мне дорогой костюм, на столе серебро,\nМогу купить что угодно, но только не то.\nЗолотая посуда, ресторан, лимузин,\nА кота мне не даст даже главный раввин.\n(Эй!)\n[Full stop]\n[Final Chorus — huge emotional vocal, higher register, wide harmonies]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Post-Chorus — wordless vocal hook]\nО-о-о, э-эй, о-о-о!\n[Outro — dry whispered punchline]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Polished mainstream Russian radio dance-pop, 120 BPM, four-on-the-floor kick, deep house bass, backbeat claps on beats two and four, simple repeating chord loop. Verse melody descends to tonic in low register; prechorus shifts to triplets and rapid dense syllables over only two pitches, then abrupt silence. Chorus bursts into a much higher louder emotionally belted melodic hook with layered interval harmonies and memorable wordless vocalise. Second verse uses exactly same harmony and tune, but intimate breathy delivery and distant backing vocals. Contrasting brief guest rap with sparse trap texture, slurred swagger and ad libs, then full-band final chorus. Original melody, serious glossy pop production, absurd Russian lyrics delivered as a dramatic romantic anthem. No borrowed melodies, no artist voice imitation. Distinct section dynamics; infectious and catchy but deliberately formulaic.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "pop",
+      "id": "69d1c424-9d86-4e76-a26b-6f0069f4ee64",
+      "title": "Формула поп-хита — редакция II",
+      "suno_title": "Некошерно есть котов — формула поп-хита",
+      "url": "https://suno.com/song/69d1c424-9d86-4e76-a26b-6f0069f4ee64",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "style_influence": 0.9
+        },
+        "description": null,
+        "duration": 154.8,
+        "lyrics": "[Verse 1 — quiet low descending melody resolving to tonic, straight four-on-the-floor]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\n[Pre-Chorus — triplet rhythm, rapid syllables on two pitches, building tension]\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n[Full one-beat silence]\n[Chorus — explosive high-register emotional belting, vocal harmonies]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Post-Chorus — wordless soaring melodic vocal hook]\nО-о-о, э-эй, о-о-о!\n[Verse 2 — same verse tune and chords, soft intimate voice, distant backing harmonies]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n[Rap bridge — contrasting guest rapper, lazy slurred flow, sparse beat]\nНа мне дорогой костюм, на столе серебро,\nМогу купить что угодно, но только не то.\nЗолотая посуда, ресторан, лимузин,\nА кота мне не даст даже главный раввин.\n(Эй!)\n[Full stop]\n[Final Chorus — huge emotional vocal, higher register, wide harmonies]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Post-Chorus — wordless vocal hook]\nО-о-о, э-эй, о-о-о!\n[Outro — dry whispered punchline]\nИ не очень вкусно.\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Polished mainstream Russian radio dance-pop, 120 BPM, four-on-the-floor kick, deep house bass, backbeat claps on beats two and four, simple repeating chord loop. Verse melody descends to tonic in low register; prechorus shifts to triplets and rapid dense syllables over only two pitches, then abrupt silence. Chorus bursts into a much higher louder emotionally belted melodic hook with layered interval harmonies and memorable wordless vocalise. Second verse uses exactly same harmony and tune, but intimate breathy delivery and distant backing vocals. Contrasting brief guest rap with sparse trap texture, slurred swagger and ad libs, then full-band final chorus. Original melody, serious glossy pop production, absurd Russian lyrics delivered as a dramatic romantic anthem. No borrowed melodies, no artist voice imitation. Distinct section dynamics; infectious and catchy but deliberately formulaic.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "protofolk",
+      "id": "e7191329-16aa-4966-8250-5b66a2d709ce",
+      "title": "Реконструкция пранапева — вариант 2 (выбранная версия)",
+      "suno_title": "Ой, люли-люли, коты — реконструкция пранапева",
+      "url": "https://suno.com/song/e7191329-16aa-4966-8250-5b66a2d709ce",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "audio_influence": 0.75,
+          "style_influence": 0.85
+        },
+        "description": null,
+        "duration": 136.4,
+        "lyrics": "[Intro — wooden flute, quiet hand drum, distant wordless voices]\n[Female lead — flowing ancestral melody]\nОй, люли-люли, коты,\nОй, люли-люли, коты!\n[Male and female voices answer]\nОй, люли-люли, коты,\nОй, люли-люли, коты!\n[Round dance — lively folk motif]\nОй, люли, ой, люли,\nОй, люли-люли, коты!\n[Low male voices — northern motif, same words]\nОй, люли-люли, коты!\nОй, люли-люли, коты!\n[Instrumental development — both source motifs intertwined]\n[Full mixed communal chorus]\nОй, люли-люли, коты,\nОй, люли-люли, коты!\nОй, люли, ой, люли,\nОй, люли-люли, коты!",
+        "mashup_clip_ids": [
+          "efdf2100-d1f6-41b0-83a1-2e13a10436d7",
+          "e136e7ec-4b41-4522-a4e8-3a2f2772b2c8"
+        ],
+        "model": "v6",
+        "style": "Contemporary pagan folk revival, speculative archaic proto-European folk reconstruction with East European round dance and Nordic folk elements, authentic-sounding but fictional modern folk festival arrangement. Blend recognizable melodic cells of BOTH supplied songs into one coherent simple ancestral modal melody, not a medley, retain both rhythmic identities in subtle variations. Warm clear female lead and deep male answering voices, communal unison, cyclical dance rhythm, frame drums, wooden flutes, bowed lyre, gusli-like plucked strings, drone, hand claps, earthy acoustic texture with subtle modern production. Start intimate, develop two related melodic variants, unite in an uplifting communal refrain. Russian lyrics as given, no additional words, no metal, no church choir, no cinematic orchestra, no Christian references.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "protofolk",
+      "id": "98835398-9365-4e0b-8c87-609e36f98b4a",
+      "title": "Реконструкция пранапева — вариант 1",
+      "suno_title": "Ой, люли-люли, коты — реконструкция пранапева",
+      "url": "https://suno.com/song/98835398-9365-4e0b-8c87-609e36f98b4a",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "audio_influence": 0.75,
+          "style_influence": 0.85
+        },
+        "description": null,
+        "duration": 133.8,
+        "lyrics": "[Intro — wooden flute, quiet hand drum, distant wordless voices]\n[Female lead — flowing ancestral melody]\nОй, люли-люли, коты,\nОй, люли-люли, коты!\n[Male and female voices answer]\nОй, люли-люли, коты,\nОй, люли-люли, коты!\n[Round dance — lively folk motif]\nОй, люли, ой, люли,\nОй, люли-люли, коты!\n[Low male voices — northern motif, same words]\nОй, люли-люли, коты!\nОй, люли-люли, коты!\n[Instrumental development — both source motifs intertwined]\n[Full mixed communal chorus]\nОй, люли-люли, коты,\nОй, люли-люли, коты!\nОй, люли, ой, люли,\nОй, люли-люли, коты!",
+        "mashup_clip_ids": [
+          "efdf2100-d1f6-41b0-83a1-2e13a10436d7",
+          "e136e7ec-4b41-4522-a4e8-3a2f2772b2c8"
+        ],
+        "model": "v6",
+        "style": "Contemporary pagan folk revival, speculative archaic proto-European folk reconstruction with East European round dance and Nordic folk elements, authentic-sounding but fictional modern folk festival arrangement. Blend recognizable melodic cells of BOTH supplied songs into one coherent simple ancestral modal melody, not a medley, retain both rhythmic identities in subtle variations. Warm clear female lead and deep male answering voices, communal unison, cyclical dance rhythm, frame drums, wooden flutes, bowed lyre, gusli-like plucked strings, drone, hand claps, earthy acoustic texture with subtle modern production. Start intimate, develop two related melodic variants, unite in an uplifting communal refrain. Russian lyrics as given, no additional words, no metal, no church choir, no cinematic orchestra, no Christian references.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "montagem",
+      "id": "d470b502-55ed-4952-baf7-1b9d4d0e6d10",
+      "title": "Montagem — вариант 1",
+      "suno_title": "Некошерно есть котов — Montagem",
+      "url": "https://suno.com/song/d470b502-55ed-4952-baf7-1b9d4d0e6d10",
+      "status": "complete",
+      "metadata": {
+        "description": "Remix the supplied original Russian song «Некошерно есть котов — антифонная литания» into an energetic Brazilian funk montagem / Brazilian phonk club track. Use the actual original choir and its melody as the main sampled hook, especially the overlapping antiphonal voices of the chorus; preserve their recognizability and Russian lyrics. Begin with an exposed atmospheric choral sample, then introduce syncopated baile funk tamborzão percussion, punchy dry kicks, claps, rolling electronic percussion, distorted deep bass, dramatic drops, rhythmic sample cuts, stutters and loops of «Некошерно» with layered high and low answering choral voices. 133 BPM. Strong contrast between solemn sacred choir and aggressive dance groove. Keep choral vocals central throughout, avoid newly composed unrelated vocal melodies, avoid unrelated MC shouts or lyrics, no trap rap verse, no metal guitars. Finish with the original dry humorous coda if possible. Make a full remix, not a new song merely inspired by it.",
+        "duration": 132.64,
+        "lyrics": "[Instrumental Hook]\n[Instrumental]\n[Instrumental Hook]\n[Instrumental]\n[Instrumental Hook]\n[Outro]",
+        "model": "v6",
+        "style": "Brazilian funk montagem, Brazilian phonk club production, 133 BPM, open with exposed solemn Russian choir sample in cathedral space, then snap into syncopated baile funk tamborzão groove with punchy dry kicks, clipped claps, rolling electronic percussion and distorted deep bass. Keep the sampled antiphonal choir as the dominant recognizable hook: preserve its original melody, Russian words, overlapping high/low call-and-response and spatial separation. Build dramatic drops through rhythmic sample cuts, tight stutters and looped choral syllables, alternating sparse sacred exposure with aggressive dense dance sections; maintain choir center stage throughout. Finish with a stripped, dry humorous coda.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "montagem",
+      "id": "bdd3dd69-a9e3-4fed-9612-3b492d6981e3",
+      "title": "Montagem — вариант 2",
+      "suno_title": "Некошерно есть котов — Montagem",
+      "url": "https://suno.com/song/bdd3dd69-a9e3-4fed-9612-3b492d6981e3",
+      "status": "complete",
+      "metadata": {
+        "description": "Remix the supplied original Russian song «Некошерно есть котов — антифонная литания» into an energetic Brazilian funk montagem / Brazilian phonk club track. Use the actual original choir and its melody as the main sampled hook, especially the overlapping antiphonal voices of the chorus; preserve their recognizability and Russian lyrics. Begin with an exposed atmospheric choral sample, then introduce syncopated baile funk tamborzão percussion, punchy dry kicks, claps, rolling electronic percussion, distorted deep bass, dramatic drops, rhythmic sample cuts, stutters and loops of «Некошерно» with layered high and low answering choral voices. 133 BPM. Strong contrast between solemn sacred choir and aggressive dance groove. Keep choral vocals central throughout, avoid newly composed unrelated vocal melodies, avoid unrelated MC shouts or lyrics, no trap rap verse, no metal guitars. Finish with the original dry humorous coda if possible. Make a full remix, not a new song merely inspired by it.",
+        "duration": 138.2,
+        "lyrics": "[Instrumental Intro]\n\n[Instrumental Drop]\n\n[Instrumental Hook]\n\n[Instrumental Breakdown]\n\n[Instrumental Drop]\n\n[Instrumental Outro]",
+        "model": "v6",
+        "style": "Brazilian funk montagem / Brazilian phonk club production at 133 BPM, syncopated baile funk tamborzão groove with dry punchy kick and claps, fast rolling electronic percussion, gritty distorted sub-bass, abrupt dramatic drops and chopped rhythmic edits. Open with exposed atmospheric sampled choir, then build into a heavy dance groove; keep the original Russian antiphonal choir sample as the dominant recognizable melodic hook, alternating high and low answering voices across the stereo field, with looped and stutter-cut syllables and escalating drops. Solemn cathedral choral texture against aggressive, clipped club drums; tight dry percussion, saturated bass, wide choral space, forceful modern club mix. Break down at the end to the original deadpan coda.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "mumble",
+      "id": "d42c16a3-ec3d-44f0-a73f-7e2898d60c37",
+      "title": "Не-не-не — вариант 1",
+      "suno_title": "Некошерно есть котов — не-не-не",
+      "url": "https://suno.com/song/d42c16a3-ec3d-44f0-a73f-7e2898d60c37",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 74.44,
+        "lyrics": "[Intro — chopped distant choir, phone speaker distortion]\nНекошерно... не-не...\n[Verse — slurred lazy autotuned mumble, words run into one another]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n[Hook — monotone chant, clipped syllables, ad-libs]\nНе-не-не, некошерно (эй)\nНекошерно есть котов (у)\nНе-не-не, некошерно\nНекошерно, некошерно.\n[Verse — swallowed consonants, half-time mumbling]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n[Hook — repetitive, heavily processed, pitched vocal doubles]\nНе-не-не, некошерно (эй)\nНекошерно есть котов (у)\nНе-не-не, некошерно\nНекошерно, некошерно.\n[Outro — unintelligible mutter]\nИ не очень вкусно... слишком много шерсти.",
+        "model": "v6",
+        "style": "Satirical late-stage viral Russian-language club mumble rap, ultra-minimal repetitive trap-pop beat, one-note detuned cheap synth loop, booming clipped 808 sub bass, dry snare, lazy triplet hi-hats, heavily exaggerated pitch correction, nasal bored male mumbling, swallowed consonants, slurred vowels, almost unintelligible rapid syllables, gratuitous pitched ad-libs, tiny repetitive hook, abrupt edits, deliberately shallow melodic development. A once-grand historical anthem reduced to an absurd disposable short-video dance hook. Brief ghostly choral texture buried far behind the beat, quickly cut off. Deadpan swagger, not a virtuoso rap performance, no intelligible polished classical vocals, no real artist voice imitation. 140 BPM half-time feel.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "mumble",
+      "id": "dc540265-5842-435c-975c-1af00b596660",
+      "title": "Не-не-не — вариант 2",
+      "suno_title": "Некошерно есть котов — не-не-не",
+      "url": "https://suno.com/song/dc540265-5842-435c-975c-1af00b596660",
+      "status": "complete",
+      "metadata": {
+        "description": null,
+        "duration": 74.8,
+        "lyrics": "[Intro — chopped distant choir, phone speaker distortion]\nНекошерно... не-не...\n[Verse — slurred lazy autotuned mumble, words run into one another]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n[Hook — monotone chant, clipped syllables, ad-libs]\nНе-не-не, некошерно (эй)\nНекошерно есть котов (у)\nНе-не-не, некошерно\nНекошерно, некошерно.\n[Verse — swallowed consonants, half-time mumbling]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n[Hook — repetitive, heavily processed, pitched vocal doubles]\nНе-не-не, некошерно (эй)\nНекошерно есть котов (у)\nНе-не-не, некошерно\nНекошерно, некошерно.\n[Outro — unintelligible mutter]\nИ не очень вкусно... слишком много шерсти.",
+        "model": "v6",
+        "style": "Satirical late-stage viral Russian-language club mumble rap, ultra-minimal repetitive trap-pop beat, one-note detuned cheap synth loop, booming clipped 808 sub bass, dry snare, lazy triplet hi-hats, heavily exaggerated pitch correction, nasal bored male mumbling, swallowed consonants, slurred vowels, almost unintelligible rapid syllables, gratuitous pitched ad-libs, tiny repetitive hook, abrupt edits, deliberately shallow melodic development. A once-grand historical anthem reduced to an absurd disposable short-video dance hook. Brief ghostly choral texture buried far behind the beat, quickly cut off. Deadpan swagger, not a virtuoso rap performance, no intelligible polished classical vocals, no real artist voice imitation. 140 BPM half-time feel.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "reggae",
+      "id": "9bd19439-4e97-4f9c-8bd0-fe2402c1df96",
+      "title": "What Is a Cat? — Roots Reggae — вариант 1",
+      "suno_title": "What Is a Cat? — Roots Reggae",
+      "url": "https://suno.com/song/9bd19439-4e97-4f9c-8bd0-fe2402c1df96",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "style_influence": 0.9
+        },
+        "description": null,
+        "duration": 199.32,
+        "lyrics": "[Intro — warm organ, deep bass, distant echoes]\nBrother, tell me something.\nCan a man eat a cat?\nHmm... what is a cat?\n[Verse 1]\nYou wake in the morning with a question in your head,\nIs the cat forbidden? Should I eat some bread instead?\nYou search through every book, you travel near and far,\nBut have you ever stopped to ask just who you are?\n[Chorus — gentle harmony]\nWhat is a cat? What is a man?\nWhat is the hunger we don't understand?\nIf eating a cat still troubles your mind,\nThere's a little more wisdom for you to find.\nLet the question float away,\nLet the silence have its say.\n[Dub break — echoing bass and organ]\nWhat is a cat?\nWhat is a cat?\n[Verse 2]\nThe cat sits quietly underneath the tree,\nHe never asks what makes him a cat or makes me me.\nYou argue with your neighbor till the morning light,\nThe cat is sleeping peacefully throughout the night.\n[Chorus]\nWhat is a cat? What is a man?\nWhat is the hunger we don't understand?\nIf eating a cat still troubles your mind,\nYou haven't reached enlightenment, my friend.\n[Bridge — spoken over deep dub bass]\nYou say: is the cat permitted?\nI say: who is asking?\nYou say: but I am hungry.\nI say: who is hungry?\n[Pause]\nThe cat opens one eye.\nAnd goes back to sleep.\n[Final chorus — warm group harmonies]\nWhat is a cat? What is a man?\nThe river keeps flowing without any plan.\nWhen you stop looking for a rule about that,\nMaybe you'll learn a little something from the cat.\n[Outro — spoken, long tape echo]\nAnd what about the fur?\nBrother...\nWhat is fur?\n[Dub instrumental fade]",
+        "model": "v6",
+        "style": "1970s Jamaican roots reggae with spacious analog dub, 73 BPM, deep melodic rolling bassline, relaxed one-drop live drums, short clean guitar chords on the offbeats, bubbling Hammond organ, warm brass accents, soulful mellow male lead vocal, gentle three-part backing harmonies, sparse spoken philosophical interludes, tape echo and spring reverb, meditative sunny atmosphere, playful absurd philosophical parable delivered with complete sincerity, original melody and lyrics, natural English vocals, no forced dialect caricature, no imitation of a specific artist or voice, no modern dancehall trap beat. Extended dub sections and a humorous understated ending.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    },
+    {
+      "exhibit": "reggae",
+      "id": "c87170ae-12b7-4cdd-b66e-77ac7f6e6660",
+      "title": "What Is a Cat? — Roots Reggae — вариант 2",
+      "suno_title": "What Is a Cat? — Roots Reggae",
+      "url": "https://suno.com/song/c87170ae-12b7-4cdd-b66e-77ac7f6e6660",
+      "status": "complete",
+      "metadata": {
+        "controls": {
+          "style_influence": 0.9
+        },
+        "description": null,
+        "duration": 200,
+        "lyrics": "[Intro — warm organ, deep bass, distant echoes]\nBrother, tell me something.\nCan a man eat a cat?\nHmm... what is a cat?\n[Verse 1]\nYou wake in the morning with a question in your head,\nIs the cat forbidden? Should I eat some bread instead?\nYou search through every book, you travel near and far,\nBut have you ever stopped to ask just who you are?\n[Chorus — gentle harmony]\nWhat is a cat? What is a man?\nWhat is the hunger we don't understand?\nIf eating a cat still troubles your mind,\nThere's a little more wisdom for you to find.\nLet the question float away,\nLet the silence have its say.\n[Dub break — echoing bass and organ]\nWhat is a cat?\nWhat is a cat?\n[Verse 2]\nThe cat sits quietly underneath the tree,\nHe never asks what makes him a cat or makes me me.\nYou argue with your neighbor till the morning light,\nThe cat is sleeping peacefully throughout the night.\n[Chorus]\nWhat is a cat? What is a man?\nWhat is the hunger we don't understand?\nIf eating a cat still troubles your mind,\nYou haven't reached enlightenment, my friend.\n[Bridge — spoken over deep dub bass]\nYou say: is the cat permitted?\nI say: who is asking?\nYou say: but I am hungry.\nI say: who is hungry?\n[Pause]\nThe cat opens one eye.\nAnd goes back to sleep.\n[Final chorus — warm group harmonies]\nWhat is a cat? What is a man?\nThe river keeps flowing without any plan.\nWhen you stop looking for a rule about that,\nMaybe you'll learn a little something from the cat.\n[Outro — spoken, long tape echo]\nAnd what about the fur?\nBrother...\nWhat is fur?\n[Dub instrumental fade]",
+        "model": "v6",
+        "style": "1970s Jamaican roots reggae with spacious analog dub, 73 BPM, deep melodic rolling bassline, relaxed one-drop live drums, short clean guitar chords on the offbeats, bubbling Hammond organ, warm brass accents, soulful mellow male lead vocal, gentle three-part backing harmonies, sparse spoken philosophical interludes, tape echo and spring reverb, meditative sunny atmosphere, playful absurd philosophical parable delivered with complete sincerity, original melody and lyrics, natural English vocals, no forced dialect caricature, no imitation of a specific artist or voice, no modern dancehall trap beat. Extended dub sections and a humorous understated ending.",
+        "type": "generate"
+      },
+      "lyrics_available": true
+    }
+  ]
+}
