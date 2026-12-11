@@ -871,6 +871,52 @@
         }
       ],
       "artwork": null
+    },
+    {
+      "id": "anime-action",
+      "title": "巨猫戦線 — Giant Cat Frontline",
+      "description": "Боевой опенинг вымышленного аниме о гигантском коте-кайдзю. Энергичный J-rock, героическая борьба и загадка древнего запрета. Японский текст с английским рефреном. Видеоряд планируется отдельно.",
+      "era": "Международные переосмысления",
+      "branch": "international",
+      "parents": [
+        "folk"
+      ],
+      "media": [
+        {
+          "type": "suno",
+          "id": "cda3fea7-8273-4cbf-a803-546d2d21f9c2",
+          "title": "巨猫戦線 — Giant Cat Frontline — вариант 1"
+        },
+        {
+          "type": "suno",
+          "id": "3e710169-a566-47d4-a557-75be9ed93373",
+          "title": "巨猫戦線 — Giant Cat Frontline — вариант 2"
+        }
+      ],
+      "artwork": null
+    },
+    {
+      "id": "anime-psychological",
+      "title": "猫は誰か — Who Is the Cat?",
+      "description": "Альтернативный психологический опенинг того же вымышленного аниме. Тревожный арт-рок, вопрос о границе между человеком, хищником и жертвой. Японский текст с английским рефреном. Видеоряд планируется отдельно.",
+      "era": "Международные переосмысления",
+      "branch": "international",
+      "parents": [
+        "folk"
+      ],
+      "media": [
+        {
+          "type": "suno",
+          "id": "0484d1d5-33b2-4a90-8781-98d3814fcbc0",
+          "title": "猫は誰か — Who Is the Cat? — вариант 1"
+        },
+        {
+          "type": "suno",
+          "id": "7685b743-fe89-4040-997f-43aaec051d2c",
+          "title": "猫は誰か — Who Is the Cat? — вариант 2"
+        }
+      ],
+      "artwork": null
     }
   ],
   "epochs": [
@@ -981,7 +1027,9 @@
         "arabic-lion",
         "ballad-experiment",
         "reggae",
-        "bollywood-love"
+        "bollywood-love",
+        "anime-action",
+        "anime-psychological"
       ]
     },
     {
