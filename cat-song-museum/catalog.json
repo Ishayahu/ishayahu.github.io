@@ -825,6 +825,29 @@
         }
       ],
       "artwork": null
+    },
+    {
+      "id": "reggae",
+      "title": "What Is a Cat? — философский регги",
+      "era": "Международные переосмысления",
+      "branch": "international",
+      "parents": [
+        "folk"
+      ],
+      "description": "Ямайская roots reggae и dub-версия на английском. Вымышленная школа философского трансцендентализма считает сам вопрос о допустимости употребления котов признаком отсутствия просветления. Герой спрашивает, что такое кот, кто спрашивает и кто голоден. Финал: «А что такое шерсть?»",
+      "media": [
+        {
+          "type": "suno",
+          "id": "9bd19439-4e97-4f9c-8bd0-fe2402c1df96",
+          "title": "What Is a Cat? — вариант 1"
+        },
+        {
+          "type": "suno",
+          "id": "c87170ae-12b7-4cdd-b66e-77ac7f6e6660",
+          "title": "What Is a Cat? — вариант 2"
+        }
+      ],
+      "artwork": null
     }
   ],
   "epochs": [
@@ -933,7 +956,8 @@
         "rave",
         "nu-metal",
         "arabic-lion",
-        "ballad-experiment"
+        "ballad-experiment",
+        "reggae"
       ]
     },
     {
