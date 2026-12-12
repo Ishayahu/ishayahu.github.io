@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "exhibit": "beatbox",
+  "fiction": true,
+  "variants": [
+    {
+      "id": "90e96271-4be3-4e85-a87c-2d25b56e6bba",
+      "title": "Некошерно есть котов — Human Beatbox",
+      "url": "https://suno.com/song/90e96271-4be3-4e85-a87c-2d25b56e6bba",
+      "status": "complete",
+      "created_at": "2026-12-12T17:24:52Z",
+      "metadata": {
+        "controls": {
+          "style_influence": 0.95
+        },
+        "description": null,
+        "duration": 139.52,
+        "lyrics": "[Intro — solo human beatbox, mouth percussion and lip bass]\n[Verse 1 — rhythmic spoken Russian over vocal beatbox]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n[Beatbox fill]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n[Chorus — layered human voices, call and response]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Break — deadpan spoken voice]\nИ не очень вкусно.\nСлишком много шерсти.\n[Extended solo human beatbox battle routine — vocal bass, rapid mouth drums, vocal scratches, rhythmic variations]\n[Final chorus — vocal ensemble]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Outro — beatbox stop, dry spoken voice]\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Pure human beatbox performance and a cappella vocal looping, 100 BPM, Russian rhythmic spoken male lead and layered vocal chorus, all percussion and bass produced by human mouths, realistic lip oscillation bass, throat bass, vocal kick snare hi hat, tongue clicks, breath rhythms, mouth scratches, intricate syncopated beatbox battle solo, close microphone live performance, dramatic stop and start transitions, playful original melody, no instruments, no synthesizers, no electronic drum machines, no instrumental backing, no sampled sounds, entirely human voice textures, clear Russian diction, deadpan humor.",
+        "type": "generate"
+      }
+    },
+    {
+      "id": "0d1204d0-b7ab-4cb0-b445-82bcd0ecb864",
+      "title": "Некошерно есть котов — Human Beatbox",
+      "url": "https://suno.com/song/0d1204d0-b7ab-4cb0-b445-82bcd0ecb864",
+      "status": "streaming",
+      "created_at": "2026-12-12T17:24:52Z",
+      "metadata": {
+        "controls": {
+          "style_influence": 0.95
+        },
+        "description": null,
+        "duration": null,
+        "lyrics": "[Intro — solo human beatbox, mouth percussion and lip bass]\n[Verse 1 — rhythmic spoken Russian over vocal beatbox]\nЯ бы съел кота на завтрак,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на полдник,\nНо оказалось, что это не кошерно.\n[Beatbox fill]\nЯ бы съел кота на обед,\nНо оказалось, что это не кошерно.\nЯ бы съел кота на ужин,\nНо оказалось, что это не кошерно.\n[Chorus — layered human voices, call and response]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Break — deadpan spoken voice]\nИ не очень вкусно.\nСлишком много шерсти.\n[Extended solo human beatbox battle routine — vocal bass, rapid mouth drums, vocal scratches, rhythmic variations]\n[Final chorus — vocal ensemble]\nНекошерно, некошерно,\nНекошерно, некошерно есть котов!\nНекошерно, некошерно,\nНекошерно, некошерно!\n[Outro — beatbox stop, dry spoken voice]\nСлишком много шерсти.",
+        "model": "v6",
+        "style": "Pure human beatbox performance and a cappella vocal looping, 100 BPM, Russian rhythmic spoken male lead and layered vocal chorus, all percussion and bass produced by human mouths, realistic lip oscillation bass, throat bass, vocal kick snare hi hat, tongue clicks, breath rhythms, mouth scratches, intricate syncopated beatbox battle solo, close microphone live performance, dramatic stop and start transitions, playful original melody, no instruments, no synthesizers, no electronic drum machines, no instrumental backing, no sampled sounds, entirely human voice textures, clear Russian diction, deadpan humor.",
+        "type": "generate"
+      }
+    }
+  ]
+}
