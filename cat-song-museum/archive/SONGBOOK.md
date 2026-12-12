@@ -98,6 +98,46 @@
 Слишком много шерсти.
 ```
 
+
+### Хасидский нигун
+
+**Редакция 1:** [Хасидский нигун — вариант 1](https://suno.com/song/ff18e0d4-0266-4089-9048-01003d5cbdd4) · [Хасидский нигун — вариант 2](https://suno.com/song/cc254b1e-6461-4110-a8ef-f40d59a99f3a)
+
+```text
+[Intro — unaccompanied men around a farbrengen table]
+Ай-яй-яй, ай-яй-яй-яй,
+На-на-на, на-на-на-на!
+[Verse 1 — one man leads, group joins]
+Я бы съел кота на завтрак,
+Но оказалось, что это не кошерно.
+Я бы съел кота на полдник,
+Но оказалось, что это не кошерно.
+[Chorus — all men sing the same memorable nigun melody]
+Некошерно, некошерно,
+Некошерно, некошерно есть котов!
+Некошерно, некошерно,
+Некошерно, некошерно!
+[Wordless nigun — rising energy]
+Ай-яй-яй, ай-яй-яй-яй,
+На-на-на, на-на-на-на!
+[Verse 2]
+Я бы съел кота на обед,
+Но оказалось, что это не кошерно.
+Я бы съел кота на ужин,
+Но оказалось, что это не кошерно.
+[Chorus — enthusiastic communal singing]
+Некошерно, некошерно,
+Некошерно, некошерно есть котов!
+Некошерно, некошерно,
+Некошерно, некошерно!
+[Quiet coda]
+И не очень вкусно.
+Слишком много шерсти.
+[Wordless nigun]
+Ай-яй-яй, ай-яй-яй-яй!
+```
+
+
 ## Культ и подполье
 
 ### Литания победившего культа
@@ -190,44 +230,6 @@
 [Coda: lone bass]
 И не очень вкусно.
 Слишком много шерсти.
-```
-
-### Хасидский нигун
-
-**Редакция 1:** [Хасидский нигун — вариант 1](https://suno.com/song/ff18e0d4-0266-4089-9048-01003d5cbdd4) · [Хасидский нигун — вариант 2](https://suno.com/song/cc254b1e-6461-4110-a8ef-f40d59a99f3a)
-
-```text
-[Intro — unaccompanied men around a farbrengen table]
-Ай-яй-яй, ай-яй-яй-яй,
-На-на-на, на-на-на-на!
-[Verse 1 — one man leads, group joins]
-Я бы съел кота на завтрак,
-Но оказалось, что это не кошерно.
-Я бы съел кота на полдник,
-Но оказалось, что это не кошерно.
-[Chorus — all men sing the same memorable nigun melody]
-Некошерно, некошерно,
-Некошерно, некошерно есть котов!
-Некошерно, некошерно,
-Некошерно, некошерно!
-[Wordless nigun — rising energy]
-Ай-яй-яй, ай-яй-яй-яй,
-На-на-на, на-на-на-на!
-[Verse 2]
-Я бы съел кота на обед,
-Но оказалось, что это не кошерно.
-Я бы съел кота на ужин,
-Но оказалось, что это не кошерно.
-[Chorus — enthusiastic communal singing]
-Некошерно, некошерно,
-Некошерно, некошерно есть котов!
-Некошерно, некошерно,
-Некошерно, некошерно!
-[Quiet coda]
-И не очень вкусно.
-Слишком много шерсти.
-[Wordless nigun]
-Ай-яй-яй, ай-яй-яй-яй!
 ```
 
 ### Музыка подполья
@@ -758,6 +760,42 @@ So... who won?
 [Quiet cat meow, crowd laughter]
 ```
 
+
+### Некошерно есть котов — Human Beatbox
+
+**Редакция 1:** [Вариант 1](https://suno.com/song/90e96271-4be3-4e85-a87c-2d25b56e6bba) · [Вариант 2](https://suno.com/song/0d1204d0-b7ab-4cb0-b445-82bcd0ecb864)
+
+```text
+[Intro — solo human beatbox, mouth percussion and lip bass]
+[Verse 1 — rhythmic spoken Russian over vocal beatbox]
+Я бы съел кота на завтрак,
+Но оказалось, что это не кошерно.
+Я бы съел кота на полдник,
+Но оказалось, что это не кошерно.
+[Beatbox fill]
+Я бы съел кота на обед,
+Но оказалось, что это не кошерно.
+Я бы съел кота на ужин,
+Но оказалось, что это не кошерно.
+[Chorus — layered human voices, call and response]
+Некошерно, некошерно,
+Некошерно, некошерно есть котов!
+Некошерно, некошерно,
+Некошерно, некошерно!
+[Break — deadpan spoken voice]
+И не очень вкусно.
+Слишком много шерсти.
+[Extended solo human beatbox battle routine — vocal bass, rapid mouth drums, vocal scratches, rhythmic variations]
+[Final chorus — vocal ensemble]
+Некошерно, некошерно,
+Некошерно, некошерно есть котов!
+Некошерно, некошерно,
+Некошерно, некошерно!
+[Outro — beatbox stop, dry spoken voice]
+Слишком много шерсти.
+```
+
+
 ## Международные музыкальные переосмысления
 
 ### Do You Wanna Eat a Cat? — европейский рейв
@@ -1275,40 +1313,6 @@ One last cry beneath the sky
 [Instrumental Outro]
 ```
 
-
-### Некошерно есть котов — Human Beatbox
-
-**Редакция 1:** [Вариант 1](https://suno.com/song/90e96271-4be3-4e85-a87c-2d25b56e6bba) · [Вариант 2](https://suno.com/song/0d1204d0-b7ab-4cb0-b445-82bcd0ecb864)
-
-```text
-[Intro — solo human beatbox, mouth percussion and lip bass]
-[Verse 1 — rhythmic spoken Russian over vocal beatbox]
-Я бы съел кота на завтрак,
-Но оказалось, что это не кошерно.
-Я бы съел кота на полдник,
-Но оказалось, что это не кошерно.
-[Beatbox fill]
-Я бы съел кота на обед,
-Но оказалось, что это не кошерно.
-Я бы съел кота на ужин,
-Но оказалось, что это не кошерно.
-[Chorus — layered human voices, call and response]
-Некошерно, некошерно,
-Некошерно, некошерно есть котов!
-Некошерно, некошерно,
-Некошерно, некошерно!
-[Break — deadpan spoken voice]
-И не очень вкусно.
-Слишком много шерсти.
-[Extended solo human beatbox battle routine — vocal bass, rapid mouth drums, vocal scratches, rhythmic variations]
-[Final chorus — vocal ensemble]
-Некошерно, некошерно,
-Некошерно, некошерно есть котов!
-Некошерно, некошерно,
-Некошерно, некошерно!
-[Outro — beatbox stop, dry spoken voice]
-Слишком много шерсти.
-```
 
 ## Культурный упадок
 
